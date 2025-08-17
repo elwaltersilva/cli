@@ -1,0 +1,27 @@
+# Configuración del toolkit (ajusta rutas/wordlists aquí)
+reports_dir: reports
+logs_dir: logs
+
+tool_paths:
+  nmap: nmap
+  sherlock: sherlock
+  wafw00f: wafw00f
+  nikto: nikto
+  whatweb: whatweb
+  gobuster: gobuster
+  curl: curl
+  dirbuster: dirbuster
+  dirsearch: dirsearch
+  wfuzz: wfuzz
+  nuclei: nuclei
+
+# Si usas DirBuster via .jar, coloca la ruta aquí (o deja vacío)
+dirbuster_jar: ""
+
+wordlists:
+  common: /usr/share/wordlists/dirb/common.txt
+  medium: /usr/share/wordlists/dirbuster/directory-list-2.3-medium.txt
+
+defaults:
+  gobuster_mode: dir
+  nuclei_templates: /root/nuclei-templates  # ajusta si tienes otra ruta
